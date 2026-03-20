@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reactreduder/static/css/main.f855e6bc.css",
+    "main.js": "/reactreduder/static/js/main.552fb947.js",
+    "static/js/453.7923b77b.chunk.js": "/reactreduder/static/js/453.7923b77b.chunk.js",
+    "index.html": "/reactreduder/index.html",
+    "main.f855e6bc.css.map": "/reactreduder/static/css/main.f855e6bc.css.map",
+    "main.552fb947.js.map": "/reactreduder/static/js/main.552fb947.js.map",
+    "453.7923b77b.chunk.js.map": "/reactreduder/static/js/453.7923b77b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.552fb947.js"
+  ]
+}
